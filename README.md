@@ -3,12 +3,12 @@
     Hi there, I'm Anthoni Ipiranga 👋
   </h1>
 <h3>
-  A passionate Software Developer focused on building robust mobile and wearable apps.
+  A passionate Software Developer focused on building robust mobile, wearable, and game experiences.
 </h3>
 
   <p>
-    <a href="https://fidd.com.br" target="_blank" rel="noopener noreferrer">
-      <img src="https://img.shields.io/badge/🕳️_FIDD-fidd.com.br-F59E0B?style=for-the-badge&labelColor=121212" alt="FIDD: fidd.com.br" height="40"/>
+    <a href="https://play.google.com/store/apps/details?id=com.ipirangatech.acaimania" target="_blank" rel="noopener noreferrer">
+      <img src="https://img.shields.io/badge/🌴_Açaímania-Google_Play-6B21A8?style=for-the-badge&labelColor=121212" alt="Açaímania on Google Play" height="40"/>
     </a>
   </p>
 
@@ -21,29 +21,22 @@
 
 ---
 
-### 🕳️ Featured Project: [FIDD](https://fidd.com.br)
+### 🌴 Featured Project: [Açaímania](https://play.google.com/store/apps/details?id=com.ipirangatech.acaimania)
 
 <table>
   <tr>
     <td>
-      <h3>🚗 <a href="https://fidd.com.br" target="_blank" rel="noopener noreferrer">fidd.com.br</a></h3>
-      <b>FIDD (Ferramenta Inteligente de Detecção de Danos)</b> is my Android app that turns your phone into a <b>pothole detector</b>.
-      Just drive: the phone senses the impact, GPS marks the exact spot, and reports from different drivers add up to a <b>collaborative, anonymous map</b> of road damage.
+      <h3>🌴 <a href="https://play.google.com/store/apps/details?id=com.ipirangatech.acaimania" target="_blank" rel="noopener noreferrer">Açaímania</a></h3>
+      <b>Açaímania</b> is an Amazonian 2D arcade game built with <b>Godot Engine</b> where you harvest fresh açaí bunches along the river while dodging hazards and beating high scores.
       <br/><br/>
       <ul>
-        <li>📳 <b>Automatic detection</b>: runs in the background with the screen locked, no need to touch the phone while driving</li>
-        <li>🧠 <b>Sensors + machine learning</b>: tells a real pothole apart from braking, speed bumps, asphalt joints or the phone moving in its mount</li>
-        <li>🗺️ <b>Self-organizing live map</b>: duplicate reports merge into a single point, confirmed once several drivers independently hit it</li>
-        <li>✅ <b>Community-driven lifecycle</b>: reported → confirmed → fixed (by community vote) → recurring if it reopens within 90 days</li>
-        <li>🏙️ <b>City ranking</b>: which cities have the most potholes, fix them fastest, or see them come back</li>
-        <li>🔒 <b>Private by design</b>: no account, no login; the map shows where the problem is, never who reported it</li>
+        <li>🌴 <b>Amazonian theme</b>: vibrant river scenery, regional folklore vibes, and custom 2D artwork</li>
+        <li>🦟 <b>Fast-paced arcade gameplay</b>: collect purple and golden açaí bunches while avoiding <i>carapanãs</i>, bees, spiders, and other forest hazards</li>
+        <li>🏆 <b>Challenges & high scores</b>: complete missions and push your personal best</li>
+        <li>🎵 <b>Original soundtrack</b>: inspired by regional <i>melody paraense</i> rhythms</li>
       </ul>
       <p align="center">
-        <a href="https://fidd.com.br" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/See_the_live_map-fidd.com.br-F59E0B?style=for-the-badge&labelColor=121212" alt="See the live map at fidd.com.br"/></a>
-        <br/>
-        <a href='https://play.google.com/store/apps/details?id=com.ipirangatech.fidd&gl=BR' target="_blank" rel="noopener noreferrer"><img alt='Get it on Google Play' src='https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png' width='200'/></a>
-        <br/>
-        <sub>🇧🇷 Available on Google Play in Brazil only</sub>
+        <a href='https://play.google.com/store/apps/details?id=com.ipirangatech.acaimania' target="_blank" rel="noopener noreferrer"><img alt='Get it on Google Play' src='https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png' width='200'/></a>
       </p>
     </td>
   </tr>
@@ -53,9 +46,10 @@
 
 ### 👨‍💻 About Me
 
-- 🕳️ Creator of **[FIDD](https://fidd.com.br)**, a crowdsourced pothole-detection app for drivers.
+- 🌴 Creator of **[Açaímania](https://play.google.com/store/apps/details?id=com.ipirangatech.acaimania)**, an Amazonian 2D arcade game on Google Play.
 - 🚀 Focused on native **Android Development** following industry best practices.
 - ⌚️ Experience in developing applications for **Wear OS**.
+- 🎮 Indie **2D Game Developer** building mobile games with **Godot Engine** (GDScript & C#).
 - 🧩 Enthusiast of **Kotlin Multiplatform (KMP)**, passionate about creating shared and efficient code.
 - 💡 Experience in designing and implementing **CI/CD pipelines** using **GitHub Actions** and **Fastlane** for automated testing, versioning, and deployment to Google Play.
 
@@ -63,9 +57,12 @@
 
 ### 📱 Top Apps
 
-**🕳️ FIDD: pothole detection** · [fidd.com.br](https://fidd.com.br) · 🇧🇷 Brazil only
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://playbadges.pavi2410.com/badge/full?id=com.ipirangatech.acaimania&theme=dark">
+  <img alt="PlayBadges Card Açaímania" src="https://playbadges.pavi2410.com/badge/full?id=com.ipirangatech.acaimania">
+</picture>
 
-<a href='https://play.google.com/store/apps/details?id=com.ipirangatech.fidd&gl=BR' target="_blank" rel="noopener noreferrer"><img alt='Get it on Google Play' src='https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png' width='200'/></a>
+<a href='https://play.google.com/store/apps/details?id=com.ipirangatech.acaimania' target="_blank" rel="noopener noreferrer"><img alt='Get it on Google Play' src='https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png' width='200'/></a>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://playbadges.pavi2410.com/badge/full?id=digital.tonima.kairos&theme=dark">
@@ -124,6 +121,18 @@
     </tr>
     <tr align="center" style="border: none;">
       <td width="130" style="border: none;">
+        <a href="https://godotengine.org/" target="_blank" rel="noreferrer">
+          <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/godot/godot-original.svg" height="40" alt="Godot Engine" />
+          <br>Godot Engine
+        </a>
+      </td>
+      <td width="130" style="border: none;">
+        <a href="https://learn.microsoft.com/dotnet/csharp/" target="_blank" rel="noreferrer">
+          <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" height="40" alt="C#" />
+          <br>C#
+        </a>
+      </td>
+      <td width="130" style="border: none;">
         <a href="https://spring.io/" target="_blank" rel="noreferrer">
           <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/spring/spring-original.svg" height="40" alt="Spring" />
           <br>Spring
@@ -147,14 +156,14 @@
           <br>Cloud
         </a>
       </td>
+    </tr>
+    <tr align="center" style="border: none;">
       <td width="130" style="border: none;">
         <a href="https://firebase.google.com/" target="_blank" rel="noreferrer">
           <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" height="40" alt="Firebase" />
           <br>Firebase
         </a>
       </td>
-    </tr>
-    <tr align="center" style="border: none;">
       <td width="130" style="border: none;">
         <a href="https://github.com/features/actions" target="_blank" rel="noreferrer">
           <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" height="40" alt="GitHub Actions" />
@@ -180,5 +189,5 @@
 ---
 
 <div align="center">
-  <sub>🚗 Hit a pothole today? Make it count at <a href="https://fidd.com.br"><b>fidd.com.br</b></a> · Thanks for visiting!</sub>
+  <sub>🌴 Ready to harvest some açaí? Check out <a href="https://play.google.com/store/apps/details?id=com.ipirangatech.acaimania"><b>Açaímania</b></a> on Google Play · Thanks for visiting!</sub>
 </div>
